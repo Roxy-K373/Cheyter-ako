@@ -12,7 +12,7 @@ $data = [
         [
             "URL" => "https://qamods.x10.mx/connect",
             "NAME" => "Migurdia Owl v1",
-            "LOGO" => "",
+            "LOGO" => "https://raw.github.com/Roxy-K373/Cheyter-akomain/Luder/Assets/roxy_logo.png",
             "DOWNLOAD" => "https://github.com/Roxy-K373/Cheyter-ako/raw/main/libRoxyv1.so",
             "GAME" => "com.garena.game.codm",
             "ARCH" => "64bit",
@@ -23,7 +23,7 @@ $data = [
         [
             "URL" => "https://qamods.x10.mx/connect",
             "NAME" => "Migurdia Owl v2",
-            "LOGO" => "",
+            "LOGO" => "https://raw.github.com/Roxy-K373/Cheyter-akomain/Luder/Assets/roxy_logo.png",
             "DOWNLOAD" => "https://github.com/Roxy-K373/Cheyter-ako/raw/main/libRoxyv2.so",
             "GAME" => "com.garena.game.codm",
             "ARCH" => "64bit",
@@ -34,7 +34,7 @@ $data = [
         [
             "URL" => "https://qamods.x10.mx/connect",
             "NAME" => "Migurdia Owl v3",
-            "LOGO" => "",
+            "LOGO" => "https://raw.github.com/Roxy-K373/Cheyter-akomain/Luder/Assets/roxy_logo.png",
             "DOWNLOAD" => "https://github.com/Roxy-K373/Cheyter-ako/raw/main/libRoxyv3.so",
             "GAME" => "com.garena.game.codm",
             "ARCH" => "64bit",
